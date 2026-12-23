@@ -1,0 +1,25 @@
+# Environment & secrets
+.env*
+.env.local
+.env.production
+
+# Vercel (do not commit — Cloudflare uses its own config)
+.vercel
+
+# Visual Studio / IDE metadata
+.vs
+
+# Dependencies
+node_modules
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Wrangler cache
+.wrangler
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

@@ -1,0 +1,13 @@
+{
+  "name": "noor-yahya-oneimage-seafoam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static site — Noor & Yahya Engagement Invitation (Seafoam, One Image)",
+  "scripts": {
+    "deploy": "wrangler pages deploy . --project-name=noor-yahya-oneimage-seafoam --branch=master",
+    "preview": "wrangler pages deploy . --project-name=noor-yahya-oneimage-seafoam --branch=master"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
